@@ -1,0 +1,5 @@
+﻿# Exclude secret files
+secrets.yaml
+app-secret.yaml
+*-secret.yaml
+*.secret.yaml
